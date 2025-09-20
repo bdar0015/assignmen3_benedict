@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta Information -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Page Title -->
+  <title>Bonehead Brewing</title>
+
+  <!-- Google Fonts: Space Grotesk for clean modern typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS File -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal Styling for Layout and Responsiveness -->
+  <style>
+    /* Global body settings */
+    body {
+      background-color: #d3d3d3;
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Header styles: top navigation/logo bar */
+    header {
+      display: flex;
+      align-items: center;
+      padding: 1rem 2rem;
+      background-color: #d3d3d3;
+    }
+
+    .logo {
+      height: 60px;
+    }
+
+    /* Container for all main content */
+    .cs-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .cs-title {
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .cs-text {
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Styling for central image in hero section */
+    .center-img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 1rem;
+      border-radius: 10px;
+    }
+
+    /* Flexbox card layout for menus */
+    .cs-card-group {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .cs-card-link {
+      text-decoration: none;
+      color: inherit;
+      flex: 1 1 calc(25% - 2rem);
+      min-width: 250px;
+      max-width: 300px;
+    }
+
+    .cs-item {
+      background-color: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease;
+      height: 100%;
+    }
+
+    .cs-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .cs-h3 {
+      font-size: 1.25rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    .cs-item-text {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    /* Contact section styling */
+    #contact-info {
+      background-color: #d3d3d3;
+      padding: 4rem 1rem;
+    }
+
+    #contact-info a {
+      color: #333;
+      text-decoration: underline;
+    }
+
+    /* Mobile responsiveness */
+    @media (max-width: 768px) {
+      .cs-card-group {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- LOGO SECTION -->
+  <header>
+    <a href="index.html">
+      <!-- Bonehead Brewing Logo -->
+      <img src="logo.png" alt="Bonehead Brewing Logo" class="logo">
+    </a>
+  </header>
+
+  <!-- HERO SECTION: Introduction and Story -->
+  <section id="hero-1946">
+    <div class="cs-container">
+      <div class="cs-content">
+        <!-- Main Brand Heading -->
+        <h2 class="cs-title">Bonehead Brewing</h2>
+
+        <!-- Brand Story Paragraph -->
+        <p class="cs-text">
+          Melbourne, circa 2016, two Boneheads decide to open an independent brewery that celebrates their awesome city and the eclectic humans that inhabit it.
+          <br><br>
+          With Boneheads like you as inspiration, we’ve been proudly making it up as we go ever since.
+          <br><br>
+          After all, we’re all Boneheads.
+        </p>
+
+        <!-- Central Visual Image -->
+        <img src="photodesign.png" alt="Bonehead Visual" class="center-img">
+      </div>
+
+      <!-- NAVIGATION CARDS SECTION -->
+      <ul class="cs-card-group">
+        <!-- Home Page Card -->
+        <a class="cs-card-link" href="home.html">
+          <li class="cs-item">
+            <h3 class="cs-h3">Home</h3>
+            <p class="cs-item-text">Your go-to destination for bold, local craft beers brewed with heart.</p>
+          </li>
+        </a>
+
+        <!-- Shop Page Card -->
+        <a class="cs-card-link" href="shop.html">
+          <li class="cs-item">
+            <h3 class="cs-h3">Shop</h3>
+            <p class="cs-item-text">Order your favourite cans, merch, and exclusive releases online.</p>
+          </li>
+        </a>
+
+        <!-- Events Page Card -->
+        <a class="cs-card-link" href="events.html">
+          <li class="cs-item">
+            <h3 class="cs-h3">Events</h3>
+            <p class="cs-item-text">From trivia nights to beer launches — there’s always something on.</p>
+          </li>
+        </a>
+
+        <!-- Taproom Menu Card -->
+        <a class="cs-card-link" href="taproom.html">
+          <li class="cs-item">
+            <h3 class="cs-h3">Taproom Menu</h3>
+            <p class="cs-item-text">Explore our rotating beers on tap and tasty bar food options.</p>
+          </li>
+        </a>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT INFORMATION -->
+  <section id="contact-info">
+    <div style="max-width: 1280px; margin: 0 auto;">
+      <div style="width: 100%; max-width: 700px; line-height: 1.8; color: #222;">
+        <!-- Reservations Contact -->
+        <h2 style="font-size: 1.5rem; margin-bottom: 1rem;">
+          <strong>For Reservations:</strong>
+          <a href="mailto:bar@boneheadbrewing.com.au">bar@boneheadbrewing.com.au</a>
+        </h2>
+
+        <!-- General Enquiries -->
+        <p><strong>General Enquiries:</strong> <a href="mailto:info@boneheadbrewing.com.au">info@boneheadbrewing.com.au</a></p>
+
+        <!-- Phone Number -->
+        <p><strong>Phone:</strong> <a href="tel:0490334892">0490 334 892</a></p>
+
+        <!-- Physical Address -->
+        <p><strong>Address:</strong> Bonehead Brewing, 86 Parsons St, Kensington, Victoria, 3031</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPTIONAL JAVASCRIPT FILE -->
+  <script src="script.js" defer></script>
+</body>
+</html>

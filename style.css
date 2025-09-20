@@ -1,0 +1,183 @@
+/* Enable smooth scrolling for internal links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base styles: set font and background */
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #d3d3d3;
+  margin: 0;
+}
+
+/* Navigation bar styling: sticky and shadowed */
+header {
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #d3d3d3;
+  position: sticky;      /* Stays visible when scrolling */
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Logo size */
+.logo {
+  height: 60px;
+}
+
+/* Padding around hero section */
+#hero-1946 {
+  padding: 4rem 1rem;
+}
+
+/* Container max width and center alignment */
+.cs-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Centered text block in hero */
+.cs-content {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Hero title text */
+.cs-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+/* Flex column layout with spacing */
+.cs-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Paragraph text inside hero */
+.cs-text {
+  max-width: 600px;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Main call-to-action button */
+.cs-button-solid {
+  background-color: #000;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for button */
+.cs-button-solid:hover {
+  background-color: #333;
+}
+
+/* Responsive image styling */
+.center-img {
+  display: block;
+  margin: 2rem auto;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Layout for homepage cards */
+.cs-card-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+/* Each card is also a clickable link */
+.cs-card-link {
+  text-decoration: none;
+  color: inherit;
+  flex: 1 1 calc(25% - 2rem);
+  min-width: 250px;
+}
+
+/* Card container box */
+.cs-item {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.25s ease-in-out;
+  height: 100%;
+}
+
+/* Hover animation for card */
+.cs-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+  background-color: #f5f5f5;
+}
+
+/* Card heading */
+.cs-h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* Card description */
+.cs-item-text {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Contact section styling */
+#contact-info {
+  background-color: #d3d3d3;
+  padding: 4rem 1rem;
+}
+
+/* Links inside contact area */
+#contact-info a {
+  color: #333;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments for tablets and smaller devices */
+@media (max-width: 768px) {
+  /* Stack cards vertically */
+  .cs-card-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Adjust heading and spacing */
+  .cs-title {
+    font-size: 2rem;
+  }
+
+  .cs-item {
+    padding: 1rem;
+  }
+
+  .cs-h3 {
+    font-size: 1.1rem;
+  }
+
+  .cs-item-text {
+    font-size: 0.95rem;
+  }
+}
